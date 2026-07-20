@@ -1,0 +1,70 @@
+# ── Dependencies ──────────────────────────────────────────────
+node_modules/
+
+# ── Build Output ─────────────────────────────────────────────
+dist/
+dist-electron/
+release/
+out/
+
+# ── Compiled Binaries ────────────────────────────────────────
+*.exe
+*.msi
+*.app
+
+# ── Environment & Secrets ────────────────────────────────────
+.env
+.env.*
+.env.local
+.env.production
+
+# ── OS & Editor ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Package Lock (keep npm, ignore others) ───────────────────
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# ── TypeScript Cache ─────────────────────────────────────────
+*.tsbuildinfo
+
+# ── Vite Cache ───────────────────────────────────────────────
+.vite/
+
+# ── Electron Builder Cache ───────────────────────────────────
+.cache/
+builder/
+
+# ── MiMoCode / Agent Metadata (CRITICAL — never commit) ────
+.mimocode/
+.mimocode/**
+**/.mimocode/
+**/.mimocode/**
+.micode/
+.micode/**
+**/.micode/
+**/.micode/**
+.claude/
+.claude/**
+**/.claude/
+**/.claude/**
+.codex/
+.codex/**
+**/.codex/
+**/.codex/**
